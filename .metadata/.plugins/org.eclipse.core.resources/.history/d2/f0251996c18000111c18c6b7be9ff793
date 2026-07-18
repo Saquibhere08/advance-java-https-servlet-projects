@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+		<form align="center" action="">
+			<input type="number" name="num1" placeholder="Enter num1"><br><br>	
+			<input type="number" name="num2" placeholder="Enter num2"><br><br>		
+			</form>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Online Calculator</title>
+</head>
+<style>
+
+</style>
+<body>
+		<form align="center" action="calculate" method="post">
+			<input type="number" name="num1" placeholder="Enter num1"><br><br>	
+			<input type="number" name="num2" placeholder="Enter num2"><br><br>
+			<input type="submit" value="submit">		
+			</form>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Calculation Succesfull</h1>
+	<h3>Check the Console</h3>
+	<br><br><br>
+	<form action="square" method="post">
+	<h1>To calculate Squares</h1>
+<input type="submit" value="Square">
+
+</form>
+
+</body>
+</html>
